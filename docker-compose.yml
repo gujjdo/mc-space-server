@@ -45,7 +45,7 @@ services:
       GENERATE_STRUCTURES: "true"
       # RCON for scripted ops/backup commands
       ENABLE_RCON: "true"
-      RCON_PASSWORD: "change-me-rcon-password"
+      RCON_PASSWORD: "horunge"
       RCON_PORT: 25575
     volumes:
       - ./data:/data

@@ -43,8 +43,11 @@ services:
       ENABLE_WHITELIST: "true"
       ENABLE_COMMAND_BLOCK: "true"
       LEVEL_TYPE: minecraft\:normal
-      LEVEL: "-4475792576490886961"
       GENERATE_STRUCTURES: "true"
+      # NOTE: seed is set via level-seed in data/server.properties (LEVEL env is
+      # NOT honored for world-seed by itzg/minecraft-server 2026-12 builds — it
+      # only sets the world folder name). Current seed: -4475792576490886961.
+      # To change seed: stop, delete the world dir, edit server.properties, start.
       # RCON for scripted ops/backup commands
       ENABLE_RCON: "true"
       RCON_PASSWORD: "horunge"

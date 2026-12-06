@@ -30,11 +30,13 @@ docker logs -f mc-space | grep -E "Done|ERROR|Preparing"
 
 ## Client setup
 
-**Ready-made pack:** `dist/mc-space-1.21.1.mrpack` (committed in this repo) — a standard Modrinth-format pack that the **CurseForge App also imports** (File → Import Profile → select the `.mrpack`). It pins all 13 mods (server-required ones marked required on both sides; Jade + Fullbright client-only) plus the **Glowing Emissive Ores** resource pack in `resourcepacks/` — enable it in-game under Options → Resource Packs. NeoForge 21.1.268 / MC 1.21.1 are declared as dependencies, so the app installs the loader for you.
+**Ready-made packs in `dist/`:**
+- `mc-space-curseforge-1.21.1.zip` — **CurseForge-format pack** (manifest.json with projectID/fileID). CurseForge App → Import Profile → this file. Installs NeoForge 21.1.268 + all 13 mods.
+- `mc-space-1.21.1.mrpack` / `.zip` — Modrinth-format equivalent for the Modrinth App or Prism Launcher.
 
-Manual alternative: Modrinth App, NeoForge 1.21.1 instance with slugs `ad-astra resourceful-lib resourceful-config common-storage-lib:alpha create mekanism jei mezzconfig:beta ferrite-core embeddium modernfix jade full-brightness-toggle` + resource pack `glowing-emissive-ores`. Then join `193.11.114.13:25565`.
+Both pin the exact same mod files (Ad Astra 1.16.26, Create 6.0.10, Mekanism 10.7.19.85, JEI 19.76.1, etc. — NeoForge 1.21.1 builds, verified against CurseForge/Modrinth). After import, join `193.11.114.13:25565`.
 
-Glowing ores note: on NeoForge 1.21.1, emissive textures need Continuity-family support; vanilla-emissive packs (e.g. "Glow Ores - Emissive Glowing Ores (Vanilla, No Mods)") work without any mod, GEO needs NeoContinuity. If GEO ores don't glow, swap to a vanilla-emissive pack.
+Glowing ores: add the **Glowing Emissive Ores** resource pack in-game (Options → Resource Packs). On NeoForge 1.21.1 it needs NeoContinuity to actually emit light; a "vanilla emissive, no mods" pack works without it. Fullbright: press **G** (Full Brightness Toggle, in the pack).
 
 ## Config
 

@@ -30,7 +30,11 @@ docker logs -f mc-space | grep -E "Done|ERROR|Preparing"
 
 ## Client setup
 
-Players need the same mods client-side. Easiest: install the **Modrinth App**, create an instance with NeoForge 1.21.1, add the same mod slugs (or install the `ad-astra`, `create`, `mekanism` etc. projects), then join the server.
+**Ready-made pack:** `dist/mc-space-1.21.1.mrpack` (committed in this repo) — a standard Modrinth-format pack that the **CurseForge App also imports** (File → Import Profile → select the `.mrpack`). It pins all 13 mods (server-required ones marked required on both sides; Jade + Fullbright client-only) plus the **Glowing Emissive Ores** resource pack in `resourcepacks/` — enable it in-game under Options → Resource Packs. NeoForge 21.1.268 / MC 1.21.1 are declared as dependencies, so the app installs the loader for you.
+
+Manual alternative: Modrinth App, NeoForge 1.21.1 instance with slugs `ad-astra resourceful-lib resourceful-config common-storage-lib:alpha create mekanism jei mezzconfig:beta ferrite-core embeddium modernfix jade full-brightness-toggle` + resource pack `glowing-emissive-ores`. Then join `193.11.114.13:25565`.
+
+Glowing ores note: on NeoForge 1.21.1, emissive textures need Continuity-family support; vanilla-emissive packs (e.g. "Glow Ores - Emissive Glowing Ores (Vanilla, No Mods)") work without any mod, GEO needs NeoContinuity. If GEO ores don't glow, swap to a vanilla-emissive pack.
 
 ## Config
 

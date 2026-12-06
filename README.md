@@ -31,7 +31,7 @@ docker logs -f mc-space | grep -E "Done|ERROR|Preparing"
 ## Client setup
 
 **Ready-made packs in `dist/`:**
-- `mc-space-curseforge-1.21.1.zip` — **CurseForge-format pack** (manifest.json with projectID/fileID). CurseForge App → Import Profile → this file. Installs NeoForge 21.1.268 + all 13 mods.
+- `mc-space-curseforge-1.21.1.zip` — **CurseForge-format pack** (~42 MB): `manifest.json` (minecraft.version 1.21.1, neoforge-21.1.268, 13 projectID/fileID entries) **plus all 13 mod jars bundled in `overrides/mods/`** (sha512-verified against Modrinth), and `modlist.html`. CurseForge App → Import Profile → this file.
 - `mc-space-1.21.1.mrpack` / `.zip` — Modrinth-format equivalent for the Modrinth App or Prism Launcher.
 
 Both pin the exact same mod files (Ad Astra 1.16.26, Create 6.0.10, Mekanism 10.7.19.85, JEI 19.76.1, etc. — NeoForge 1.21.1 builds, verified against CurseForge/Modrinth). After import, join `193.11.114.13:25565`.

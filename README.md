@@ -31,7 +31,7 @@ docker logs -f mc-space | grep -E "Done|ERROR|Preparing"
 ## Client setup
 
 **Ready-made packs in `dist/`:**
-- `mc-space-curseforge-1.21.1.zip` — **CurseForge-format pack** (~54 MB): `manifest.json` (minecraft.version 1.21.1, neoforge-21.1.268, 13 projectID/fileID entries), all 13 mod jars in `overrides/mods/` (sha512-verified), **plus resource packs in `overrides/resourcepacks/`**: Faithful 32x (full texture overhaul) and Glowing Emissive Ores (v1.117.0, 305+ mods incl. Ad Astra/Mekanism ores). Enable them in-game: Options → Resource Packs — put **GEO above Faithful**. CurseForge App → Import Profile → this file.
+- `mc-space-curseforge-1.21.1.zip` — **CurseForge-format pack** (~55 MB): `manifest.json` (minecraft.version 1.21.1, neoforge-21.1.268, 14 projectID/fileID entries), all 14 mod jars in `overrides/mods/` (sha512-verified; includes **Collective 8.88**, required by Full Brightness Toggle), **plus resource packs in `overrides/resourcepacks/`**: Faithful 32x (full texture overhaul) and Glowing Emissive Ores (v1.117.0, 305+ mods incl. Ad Astra/Mekanism ores). Enable them in-game: Options → Resource Packs — put **GEO above Faithful**. CurseForge App → Import Profile → this file.
 - `mc-space-1.21.1.mrpack` / `.zip` — Modrinth-format equivalent for the Modrinth App or Prism Launcher.
 
 Both pin the exact same mod files (Ad Astra 1.16.26, Create 6.0.10, Mekanism 10.7.19.85, JEI 19.76.1, etc. — NeoForge 1.21.1 builds, verified against CurseForge/Modrinth). After import, join `193.11.114.13:25565`.

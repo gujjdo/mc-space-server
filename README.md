@@ -24,7 +24,8 @@ docker logs -f mc-space | grep -E "Done|ERROR|Preparing"
 | Resourceful Lib / Config / Common Storage Lib | libs | Ad Astra's required dependencies |
 | Create | `create` | Mechanical automation (with Flywheel, Ponder) |
 | Mekanism | `mekanism` | High-tier tech/energy |
-| JEI | `jei` | Recipe viewer |
+| jei | `jei` | Recipe viewer (needs MezzConfig since JEI 19.71+) |
+| MezzConfig | `mezzconfig:beta` | JEI's standalone config lib (beta-only on Modrinth for 1.21.1) |
 | FerriteCore, Embeddium, ModernFix | perf | RAM, rendering, general perf |
 
 ## Client setup

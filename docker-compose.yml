@@ -40,6 +40,7 @@ services:
       MAX_TICK_TIME: 180000
       ONLINE_MODE: "true"
       ENFORCE_SECURE_PROFILE: "true"
+      ENABLE_WHITELIST: "true"
       ENABLE_COMMAND_BLOCK: "true"
       LEVEL_TYPE: minecraft\:normal
       GENERATE_STRUCTURES: "true"

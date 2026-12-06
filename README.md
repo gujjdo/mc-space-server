@@ -31,7 +31,9 @@ docker logs -f mc-space | grep -E "Done|ERROR|Preparing"
 ## Client setup
 
 **Ready-made packs in `dist/`:**
-- `mc-space-curseforge-1.21.1.zip` — **CurseForge-format pack** (~55 MB): `manifest.json` (minecraft.version 1.21.1, neoforge-21.1.268, 14 projectID/fileID entries), all 14 mod jars in `overrides/mods/` (sha512-verified; includes **Collective 8.88**, required by Full Brightness Toggle), **plus resource packs in `overrides/resourcepacks/`**: Faithful 32x (full texture overhaul) and Glowing Emissive Ores (v1.117.0, 305+ mods incl. Ad Astra/Mekanism ores). Enable them in-game: Options → Resource Packs — put **GEO above Faithful**. CurseForge App → Import Profile → this file.
+- `mc-space-curseforge-1.21.1.zip` — **CurseForge-format pack** (~58 MB): `manifest.json` (minecraft.version 1.21.1, neoforge-21.1.268, 15 projectID/fileID entries), 15 mod jars in `overrides/mods/` (sha512-verified; includes **Iris 1.8.12** shader loader + Collective 8.88), a **Complementary Reimagined r5.10.1 shader pack** in `overrides/shaderpacks/`, and resource packs in `overrides/resourcepacks/` (Faithful 32x + Glowing Emissive Ores). CurseForge App → Import Profile → this file.
+
+Graphics stack: **Embeddium** (Sodium fork, already in pack — the FPS side) + **Iris** (the shader loader; OptiFine doesn't exist for NeoForge 1.21.1, Iris is the modern replacement and runs OptiFine-style packs). In-game: Video Settings → Shader Packs → enable **Complementary Reimagined**. Resource packs: GEO above Faithful. Fullbright: G key. If shaders tank your FPS, Complementary has Potato→Ultra profiles in its settings.
 - `mc-space-1.21.1.mrpack` / `.zip` — Modrinth-format equivalent for the Modrinth App or Prism Launcher.
 
 Both pin the exact same mod files (Ad Astra 1.16.26, Create 6.0.10, Mekanism 10.7.19.85, JEI 19.76.1, etc. — NeoForge 1.21.1 builds, verified against CurseForge/Modrinth). After import, join `193.11.114.13:25565`.

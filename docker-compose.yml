@@ -21,12 +21,11 @@ services:
         ad-astra
         resourceful-lib
         resourceful-config
-        common-storage-lib
+        common-storage-lib:alpha
         create
-        flywheel
-        ponder
         mekanism
         jei
+        mezzconfig:beta
         ferrite-core
         embeddium
         modernfix

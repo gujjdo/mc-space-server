@@ -1,0 +1,52 @@
+services:
+  mc-space:
+    image: itzg/minecraft-server:java21
+    container_name: mc-space
+    restart: unless-stopped
+    tty: true
+    stdin_open: true
+    ports:
+      - "25565:25565"
+      - "24454:24454/udp"   # voice chat (optional)
+    environment:
+      EULA: "true"
+      TYPE: NEOFORGE
+      VERSION: "1.21.1"
+      MEMORY: 10G
+      USE_AIKAR_FLAGS: "true"
+      # Core space mod + its required libraries (verified on Modrinth for NeoForge 1.21.1)
+      # Tech progression so reaching orbit is an engineering project, not a teleport
+      # Performance + QoL
+      MODRINTH_PROJECTS: |
+        ad-astra
+        resourceful-lib
+        resourceful-config
+        common-storage-lib
+        create
+        flywheel
+        ponder
+        mekanism
+        jei
+        ferrite-core
+        embeddium
+        modernfix
+      MOTD: "§b§lSPACE §r§8| §aAd Astra + Create + Mekanism §7(1.21.1 NeoForge)"
+      DIFFICULTY: normal
+      MODE: survival
+      MAX_PLAYERS: 10
+      VIEW_DISTANCE: 10
+      SIMULATION_DISTANCE: 6
+      ALLOW_FLIGHT: "true"
+      SPAWN_PROTECTION: 0
+      MAX_TICK_TIME: 180000
+      ONLINE_MODE: "true"
+      ENFORCE_SECURE_PROFILE: "true"
+      ENABLE_COMMAND_BLOCK: "true"
+      LEVEL_TYPE: minecraft\:normal
+      GENERATE_STRUCTURES: "true"
+      # RCON for scripted ops/backup commands
+      ENABLE_RCON: "true"
+      RCON_PASSWORD: "change-me-rcon-password"
+      RCON_PORT: 25575
+    volumes:
+      - ./data:/data

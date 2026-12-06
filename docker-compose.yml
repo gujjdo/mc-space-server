@@ -43,6 +43,7 @@ services:
       ENABLE_WHITELIST: "true"
       ENABLE_COMMAND_BLOCK: "true"
       LEVEL_TYPE: minecraft\:normal
+      LEVEL: "-4475792576490886961"
       GENERATE_STRUCTURES: "true"
       # RCON for scripted ops/backup commands
       ENABLE_RCON: "true"
